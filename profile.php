@@ -1,4 +1,9 @@
+
+<<<<<<< HEAD
 // i kiw i mham
+=======
+// i love nong Q
+>>>>>>> 857fce5ec1256aa3e4328e5ed41afe6bfbb1269d
 <?php
 /**
  * Developer Portfolio - Methawin Sawangsin
